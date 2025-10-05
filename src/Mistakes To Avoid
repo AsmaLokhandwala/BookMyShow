@@ -1,0 +1,27 @@
+correct hierarchy:
+should be inside
+        -com.example.demo
+               |-models
+               |-controllers
+               |-dtos
+               |-repository
+               |-services
+                ...
+                ...
+               |-BookMySHowAllpication.java
+
+Incorrect that i did:
+-- made all things at same level
+    -com.example.demo
+    -models
+    -controllers
+    -dtos
+    -repository
+    -services
+
+  This mistake will not create tables in database
+
+
+  Code is working.........
+
+  .............................Done.................................
